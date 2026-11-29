@@ -1,0 +1,85 @@
+WORDS = "/home/claude/vo/hippo.words.json"
+TAIL = 2.2
+BG = "#0b3b4a"
+MARKS = {"insult1": "d'abruti", "insult2": "tocard", "reveal": "DÉJÀ re-enceint", "deuxmille": "DEUX MILLE",
+         "f1": "Fait numéro un", "f2": "Fait numéro deux", "f3": "Fait numéro trois", "cta": "Alors dis-moi", "zero": "Zéro congé"}
+SCENES = [
+    {"anchor": "Tu savais", "els": [
+        ("title", {"t": "Chez l'hippocampe", "y": 340, "size": 70}),
+        ("title", {"t": "c'est le papa<br>qui accouche", "y": 470, "size": 96, "c": "yel"}),
+        ("photo", {"f": "hippo1.jpg", "x": 504, "y": 820, "w": 440, "h": 500, "rot": -3}),
+        ("emo", {"n": "pregnant_man", "x": 790, "y": 700, "s": 220, "z": 3}),
+        ("pill", {"t": "LE DERNIER FAIT, PERSONNE Y CROIT", "y": 1050, "c": "pnk", "size": 36, "at": "dernier"}),
+    ]},
+    {"anchor": "Fait numéro un", "els": [
+        ("cnt", {"t": "FAIT 1/3"}),
+        ("title", {"t": "La femelle pond<br>dans SA poche", "y": 450, "size": 78}),
+        ("emo", {"n": "tropical_fish", "x": 240, "y": 780, "s": 260, "anim": "left", "at": "femelle", "out": "LUI"}),
+        ("emo", {"n": "egg", "x": 504, "y": 780, "s": 140, "at": "œufs", "loop": "bob", "out": "LUI"}),
+        ("emo", {"n": "pregnant_man", "x": 770, "y": 760, "s": 280, "anim": "right", "at": "poche", "out": "LUI"}),
+        ("title", {"t": "C'est LUI<br>qui féconde", "y": 720, "size": 110, "c": "yel", "anim": "slam", "at": "LUI"}),
+        ("mascot", {"p": "explique", "side": "r", "at": "LUI", "h": 330, "y": 1010}),
+    ]},
+    {"anchor": "Un papa enceint", "els": [
+        ("emo", {"n": "pregnant_man", "x": 320, "y": 680, "s": 380, "loop": "bob"}),
+        ("title", {"t": "Un papa enceint", "y": 400, "size": 90, "c": "yel"}),
+        ("emo", {"n": "wilted_flower", "x": 720, "y": 620, "s": 260, "at": "plante", "out": "espèce", "anim": "drop"}),
+        ("mascot", {"p": "moqueur", "side": "r", "at": "toi", "h": 420, "y": 900}),
+        ("ins", {"t": "Espèce d'abruti", "y": 960, "size": 88, "at": "espèce"}),
+    ]},
+    {"anchor": "Fait numéro deux", "els": [
+        ("cnt", {"t": "FAIT 2/3"}),
+        ("title", {"t": "Sa poche =<br>un ventre de maman", "y": 440, "size": 74}),
+        ("photo", {"f": "hippo2.jpg", "x": 330, "y": 800, "w": 380, "h": 470, "rot": -4, "anim": "left"}),
+        ("pill", {"t": "OXYGÈNE", "x": 760, "y": 660, "c": "cya", "at": "l'oxygène"}),
+        ("emo", {"n": "bubbles", "x": 760, "y": 560, "s": 130, "at": "l'oxygène", "loop": "bob"}),
+        ("pill", {"t": "NOURRITURE", "x": 760, "y": 780, "c": "grn", "at": "nourriture"}),
+        ("pill", {"t": "2 À 4 SEMAINES", "x": 740, "y": 900, "c": "yel", "at": "deux à", "size": 46}),
+        ("emo", {"n": "calendar", "x": 840, "y": 1000, "s": 120, "at": "deux à"}),
+        ("src", {"t": "Source : Discover Wildlife"}),
+    ]},
+    {"anchor": "Mais attends", "els": [
+        ("title", {"t": "Mais attends…<br>c'est pire", "y": 600, "size": 100, "c": "pnk", "anim": "slam", "out": "accouche"}),
+        ("cnt", {"t": "FAIT 3/3", "at": "Fait"}),
+        ("title", {"t": "Il accouche", "y": 430, "size": 120, "c": "yel", "anim": "slam", "at": "accouche"}),
+        ("emo", {"n": "pregnant_man", "x": 504, "y": 700, "s": 300, "at": "accouche", "loop": "shake", "out": "DEUX"}),
+        ("pill", {"t": "DE VRAIES CONTRACTIONS", "y": 900, "c": "red", "at": "contractions", "out": "DEUX"}),
+        ("count", {"to": 2000, "y": 680, "at": "DEUX", "dur": 0.7}),
+        ("title", {"t": "bébés d'un coup", "y": 820, "size": 76, "at": "bébés"}),
+        ("burst", {"n": "tropical_fish", "count": 16, "at": "MILLE", "y0": 560, "y1": 1040}),
+        ("src", {"t": "Source : National Geographic", "at": "DEUX"}),
+    ]},
+    {"anchor": "Deux mille. Toi", "enter": "punch", "els": [
+        ("gold", {"t": "2000", "y": 560, "size": 170, "out": "trois"}),
+        ("emo", {"n": "email", "x": 300, "y": 560, "s": 200, "at": "trois", "anim": "drop"}),
+        ("emo", {"n": "email", "x": 504, "y": 520, "s": 200, "at": "mails", "anim": "drop"}),
+        ("emo", {"n": "email", "x": 700, "y": 560, "s": 200, "at": "lire", "anim": "drop"}),
+        ("title", {"t": "3 mails = crise", "y": 380, "size": 80, "at": "câble"}),
+        ("mascot", {"p": "blase", "side": "l", "at": "Toi", "h": 420, "y": 880}),
+        ("ins", {"t": "Tocard", "y": 860, "size": 140, "at": "tocard"}),
+    ]},
+    {"anchor": "Et le plus fou", "enter": "zoomout", "els": [
+        ("title", {"t": "Et le plus fou…", "y": 640, "size": 110, "c": "pnk", "anim": "slam"}),
+        ("emo", {"n": "face_screaming_in_fear", "x": 504, "y": 860, "s": 220, "at": "fou"}),
+    ]},
+    {"anchor": "Un ou deux jours", "els": [
+        ("pill", {"t": "1 À 2 JOURS APRÈS L'ACCOUCHEMENT", "y": 380, "c": "cya", "size": 34}),
+        ("emo", {"n": "repeat_button", "x": 504, "y": 640, "s": 260, "loop": "spin", "out": "DÉJÀ"}),
+        ("flash", {"at": "DÉJÀ"}),
+        ("gold", {"t": "DÉJÀ<br>RE-ENCEINT", "y": 620, "size": 100, "at": "DÉJÀ"}),
+        ("mascot", {"p": "choque", "side": "l", "at": "DÉJÀ", "h": 420, "y": 900}),
+        ("src", {"t": "Source : The Seahorse Trust", "at": "DÉJÀ"}),
+    ]},
+    {"anchor": "Zéro congé", "els": [
+        ("title", {"t": "Zéro congé<br>paternité", "y": 460, "size": 100, "c": "yel", "anim": "slam"}),
+        ("emo", {"n": "cross_mark", "x": 504, "y": 760, "s": 240}),
+        ("mascot", {"p": "rigole", "side": "r", "h": 420, "y": 900, "at": 0.2}),
+    ]},
+    {"anchor": "Alors dis-moi", "els": [
+        ("title", {"t": "T'aurais tenu<br>combien de grossesses ?", "y": 430, "size": 72, "c": "yel"}),
+        ("pill", {"t": "1", "x": 360, "y": 680, "c": "grn", "size": 120, "at": "combien"}),
+        ("pill", {"t": "0", "x": 650, "y": 680, "c": "red", "size": 120, "at": "grossesses"}),
+        ("pill", {"t": "RÉPONDS EN COMMENTAIRE", "x": 420, "y": 860, "c": "wht", "size": 38}),
+        ("mascot", {"p": "pouce", "side": "r", "h": 340, "y": 1050, "at": 0.3}),
+    ]},
+]

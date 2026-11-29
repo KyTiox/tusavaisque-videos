@@ -4,7 +4,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 
 | fait | ratio | vues | compte | thème |
 |---|---|---|---|---|
-| [ ] | 224.9x | 2,8 M | @bodyetmind | Pourquoi un petit jet d'eau sort parfois sous la langue |
+| [x] 2026-11-29 | 224.9x | 2,8 M | @bodyetmind | Pourquoi un petit jet d'eau sort parfois sous la langue |
 | [ ] | 73.1x | 701 k | @ptitharicot01 | Le poisson trépied, la créature la plus malchanceuse |
 | [ ] | 25.3x | 2,6 M | @1dexin | Tous les services de renseignement expliqués (série 1/12) |
 | [ ] | 21.3x | 1,3 M | @zen2d8 | Les fois où t'as failli mourir sans le savoir (série 2/4) |
@@ -20,7 +20,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [ ] | 4.2x | 432 k | @1dexin | Ce que fait chaque durée de sommeil : plus de 12 h (série) |
 | [ ] | 4.1x | 249 k | @zen2d8 | Les fois où t'as failli mourir sans le savoir (retenir un éternuement) |
 | [ ] | 4.0x | 38 k | @ptitharicot01 | Le wombat fait des crottes carrées |
-| [ ] | 2.6x | 938 k | @corps.lucide | Se raser fait repousser les poils plus épais ? (vrai/faux) |
+| [x] 2026-11-29 | 2.6x | 938 k | @corps.lucide | Se raser fait repousser les poils plus épais ? (vrai/faux) |
 | [ ] | 2.5x | 152 k | @zen2d8 | Les défauts qui sont des super-pouvoirs |
 | [ ] | 2.5x | 31 k | @bodyetmind | Pourquoi on retire les dents de sagesse |
 | [ ] | 2.0x | 19 k | @ptitharicot01 | Tu n'aurais pas survécu 5 min chez les Aztèques |
@@ -28,7 +28,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [ ] | 1.7x | 608 k | @corps.lucide | Sortir les cheveux mouillés rend malade ? (vrai/faux) |
 | [ ] | 19x | 286 k | @geodocu3 | Un pont entre l'Afrique et l'Amérique du Sud : pourquoi c'est impossible |
 | [ ] | 175x | 389 k | @b.clifton.d7g.0708 | Tu pièges une araignée sous un verre et tu l'oublies : que se passe-t-il ? |
-| [ ] | 154x | 1,2 M | @hrb.fkoh | L'hippocampe : c'est le papa qui accouche |
+| [x] 2026-11-29 | 154x | 1,2 M | @hrb.fkoh | L'hippocampe : c'est le papa qui accouche |
 | [ ] | 56x | 109 k | @lefandespace | Combien de fois la Terre a fait le tour de la Voie lactée |
 | [ ] | 10x | 47 k | @scilux_ | Une histoire de fesses (Kallipyge, Grèce antique) |
 | [ ] | 8x | 182 k | @toprecetass.rm2 | Pourquoi une personne en bonne santé pète 15 à 20 fois par jour |
