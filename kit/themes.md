@@ -8,7 +8,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [x] 2026-11-30 | 73.1x | 701 k | @ptitharicot01 | Le poisson trépied, la créature la plus malchanceuse |
 | [ ] | 25.3x | 2,6 M | @1dexin | Tous les services de renseignement expliqués (série 1/12) |
 | [x] 2026-11-30 | 21.3x | 1,3 M | @zen2d8 | Les fois où t'as failli mourir sans le savoir (série 2/4) |
-| [ ] | 19.4x | 2,0 M | @1dexin | Les groupes sanguins expliqués (série, O-) |
+| [x] 2026-12-03 | 19.4x | 2,0 M | @1dexin | Les groupes sanguins expliqués (série, O-) |
 | [ ] | 18.5x | 1,9 M | @1dexin | Les parasites humains les plus terrifiants : le ténia (série) |
 | [x] 2026-11-30 | 17.3x | 1,4 M | @cacestle | Pourquoi il ne faut presque jamais tuer la scutigère chez toi |
 | [x] 2026-11-30 | 13.6x | 1,1 M | @cacestle | Pourquoi un lion passe à 30 cm de toi en safari sans t'attaquer |
@@ -19,7 +19,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [ ] | 4.8x | 294 k | @zen2d8 | Les défauts qui sont des super-pouvoirs, expliqués |
 | [ ] | 4.2x | 432 k | @1dexin | Ce que fait chaque durée de sommeil : plus de 12 h (série) |
 | [ ] | 4.1x | 249 k | @zen2d8 | Les fois où t'as failli mourir sans le savoir (retenir un éternuement) |
-| [ ] | 4.0x | 38 k | @ptitharicot01 | Le wombat fait des crottes carrées |
+| [x] 2026-12-03 | 4.0x | 38 k | @ptitharicot01 | Le wombat fait des crottes carrées |
 | [x] 2026-11-29 | 2.6x | 938 k | @corps.lucide | Se raser fait repousser les poils plus épais ? (vrai/faux) |
 | [ ] | 2.5x | 152 k | @zen2d8 | Les défauts qui sont des super-pouvoirs |
 | [ ] | 2.5x | 31 k | @bodyetmind | Pourquoi on retire les dents de sagesse |
@@ -31,7 +31,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [x] 2026-11-29 | 154x | 1,2 M | @hrb.fkoh | L'hippocampe : c'est le papa qui accouche |
 | [x] 2026-11-30 | 56x | 109 k | @lefandespace | Combien de fois la Terre a fait le tour de la Voie lactée |
 | [ ] | 10x | 47 k | @scilux_ | Une histoire de fesses (Kallipyge, Grèce antique) |
-| [ ] | 8x | 182 k | @toprecetass.rm2 | Pourquoi une personne en bonne santé pète 15 à 20 fois par jour |
+| [x] 2026-12-03 | 8x | 182 k | @toprecetass.rm2 | Pourquoi une personne en bonne santé pète 15 à 20 fois par jour |
 
 ## Formats qui reviennent dans les gros succès animés
 - Vrai ou faux sur une croyance du quotidien (« Se raser fait repousser plus épais ? », « Craquer ses doigts c'est mauvais ? ») : @corps.lucide, 300 k à 940 k à chaque fois.

@@ -102,7 +102,7 @@ window.__timelines["{sid}"]=tl;</script></template>"""
         C = S["cap"]
         cap_html, cap_js = [], []
         for gi, g in enumerate(groups):
-            g0 = g[0]["s"] - 0.05
+            g0 = max(g[0]["s"] - 0.05, 0.35)
             g1 = groups[gi + 1][0]["s"] - 0.05 if gi + 1 < len(groups) else D
             g1 = min(g1, g[-1]["e"] + 0.6)
             spans = []
