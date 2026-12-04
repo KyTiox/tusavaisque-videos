@@ -9,12 +9,12 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [ ] | 25.3x | 2,6 M | @1dexin | Tous les services de renseignement expliqués (série 1/12) |
 | [x] 2026-11-30 | 21.3x | 1,3 M | @zen2d8 | Les fois où t'as failli mourir sans le savoir (série 2/4) |
 | [x] 2026-12-03 | 19.4x | 2,0 M | @1dexin | Les groupes sanguins expliqués (série, O-) |
-| [ ] | 18.5x | 1,9 M | @1dexin | Les parasites humains les plus terrifiants : le ténia (série) |
+| [x] 2026-12-04 | 18.5x | 1,9 M | @1dexin | Les parasites humains les plus terrifiants : le ténia (série) |
 | [x] 2026-11-30 | 17.3x | 1,4 M | @cacestle | Pourquoi il ne faut presque jamais tuer la scutigère chez toi |
 | [x] 2026-11-30 | 13.6x | 1,1 M | @cacestle | Pourquoi un lion passe à 30 cm de toi en safari sans t'attaquer |
 | [x] 2026-11-30 | 13.6x | 1,1 M | @cacestle | Pourquoi on ne voit jamais de bébés pigeons |
 | [ ] | 10.7x | 133 k | @bodyetmind | Ce que ton nez fait vraiment |
-| [ ] | 8.6x | 700 k | @cacestle | Pourquoi la nature n'est pas remplie de cadavres |
+| [x] 2026-12-04 | 8.6x | 700 k | @cacestle | Pourquoi la nature n'est pas remplie de cadavres |
 | [ ] | 7.5x | 94 k | @bodyetmind | Pourquoi une boucle d'oreille sent parfois mauvais |
 | [ ] | 4.8x | 294 k | @zen2d8 | Les défauts qui sont des super-pouvoirs, expliqués |
 | [ ] | 4.2x | 432 k | @1dexin | Ce que fait chaque durée de sommeil : plus de 12 h (série) |
@@ -26,7 +26,7 @@ Relevé vidIQ du 29/11/2026 : 10 dernières vidéos de comptes FR en animation 2
 | [ ] | 2.0x | 19 k | @ptitharicot01 | Tu n'aurais pas survécu 5 min chez les Aztèques |
 | [ ] | 1.9x | 156 k | @cacestle | Pourquoi on ne mange pas de krill |
 | [x] 2026-11-30 | 1.7x | 608 k | @corps.lucide | Sortir les cheveux mouillés rend malade ? (vrai/faux) |
-| [ ] | 19x | 286 k | @geodocu3 | Un pont entre l'Afrique et l'Amérique du Sud : pourquoi c'est impossible |
+| [x] 2026-12-04 | 19x | 286 k | @geodocu3 | Un pont entre l'Afrique et l'Amérique du Sud : pourquoi c'est impossible |
 | [x] 2026-11-30 | 175x | 389 k | @b.clifton.d7g.0708 | Tu pièges une araignée sous un verre et tu l'oublies : que se passe-t-il ? |
 | [x] 2026-11-29 | 154x | 1,2 M | @hrb.fkoh | L'hippocampe : c'est le papa qui accouche |
 | [x] 2026-11-30 | 56x | 109 k | @lefandespace | Combien de fois la Terre a fait le tour de la Voie lactée |
